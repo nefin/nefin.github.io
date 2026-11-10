@@ -77,7 +77,7 @@ Documento de referência para decisões de design do site. Registra o que existi
 
 ## Decisões pendentes
 
-- [ ] Definir se o logotipo "NEFIN" na navbar fica só em texto ou ganha um símbolo
+- [x] Logotipo com símbolo → brand kit em `brandkit/` (2026-11-10; ver seção abaixo). Falta aplicar no site: favicon e navbar ainda usam o N geométrico antigo e o texto "NEFIN"
 - [ ] Avaliar se inclui foto da USP / FEA no hero ou mantém fundo sólido
 - [ ] Decidir o tom exato do dourado — pode ser ajustado de `#C8963E` para algo mais frio ou mais vivo
 - [x] Cor primária aproximada do azul USP oficial → `#003082`
@@ -93,3 +93,32 @@ Para decisões futuras que queiram alinhar com a identidade da universidade:
 | Azul USP (oficial) | `#003082` |
 | Azul USP claro | `#0066CC` |
 | Amarelo USP | `#F5A800` |
+
+---
+
+## Logo (brand kit, 2026-11-10)
+
+O logo antigo (a onda sonora com "nefin / FEA-USP", `static/img/logos/logo_horizontal_*.png` e `logo.png`) foi
+**aposentado**. A marca nova parte do que o site já usava e o orientador aprovou. Arquivos e regras de uso em
+[`brandkit/README.md`](../brandkit/README.md); folha de prova em `brandkit/sheet_gelasio.png`.
+
+Decisões tomadas:
+- **Símbolo:** o quadrado do favicon (azul `#003082`, cantos de raio 8 numa grade de 64, barra dourada `#C8963E`),
+  com o **N serifado do logotipo** no lugar do N geométrico do favicon. Assim o símbolo e o logotipo falam a mesma
+  língua.
+- **Fonte:** **Gelasio** (Bold no logotipo, Regular no descritor). É livre (OFL) e tem as mesmas métricas da
+  Georgia, a fonte dos títulos do site. Preferida à Georgia, que é da Microsoft e cuja licença não cobre
+  redistribuir os contornos. No site, os títulos continuam em Georgia, a diferença é imperceptível.
+- **Descritor:** "Center for Research in Financial Economics / of the University of São Paulo", a frase do site
+  antigo.
+- **Dois logos, nunca lado a lado:**
+  - o **logo**: "NEFIN" com uma linha dourada da largura da palavra e o descritor embaixo; há também uma versão sem o
+    descritor, para tamanhos pequenos;
+  - o **símbolo**: o logo curto, para ícone do site, favicon e avatar.
+
+  Uma primeira versão (2026-11-10) juntava símbolo + NEFIN em assinaturas horizontais e verticais. Caiu porque o N
+  se repetia ("N NEFIN"). A linha dourada sob o NEFIN leva a barra do símbolo para o logo.
+- **Versões:**
+  - colorida;
+  - invertida, para fundo azul;
+  - preta e branca, de uma cor só, com o N e a barra vazados.

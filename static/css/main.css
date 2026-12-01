@@ -204,10 +204,10 @@ ul { list-style: none; }
 .research-tab:hover, .research-tab.active { background: var(--primary); color: var(--white); border-color: var(--primary); text-decoration: none; }
 
 /* ── Sponsor ── */
-.sponsor-section { padding: 2.5rem 0; border-top: 1px solid var(--gray-200); text-align: center; }
-.sponsor-section p { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gray-400); margin-bottom: 1rem; }
-.sponsor-logo { max-height: 48px; margin: 0 auto; filter: grayscale(100%); opacity: .55; transition: opacity .2s, filter .2s; }
-.sponsor-logo:hover { filter: none; opacity: 1; }
+.sponsor-section { padding: 3.5rem 0; border-top: 1px solid var(--gray-200); text-align: center; }
+.sponsor-section p { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gray-500); margin-bottom: 1.25rem; }
+/* Full color, no hover trick: FIPE asked (2026-12) for the logo to stand out. */
+.sponsor-logo { height: 120px; width: auto; margin: 0 auto; }
 
 /* ── Footer ── */
 .footer { background: var(--primary-dark); color: rgba(255,255,255,.8); padding: 4rem 0 2rem; }
@@ -215,6 +215,9 @@ ul { list-style: none; }
 @media (max-width: 640px) { .footer__grid { grid-template-columns: 1fr; gap: 2rem; } }
 .footer__brand { font-family: var(--font-serif); font-size: 1.5rem; color: var(--white); margin-bottom: .75rem; }
 .footer__desc  { font-size: .875rem; line-height: 1.7; max-width: 380px; }
+.footer__sponsor { font-size: .875rem; margin-top: 1rem; }
+.footer__sponsor a { color: var(--white); font-weight: 600; border-bottom: 1px solid var(--accent); }
+.footer__sponsor a:hover { color: var(--accent); }
 .footer__label { font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.4); margin-bottom: .85rem; }
 .footer__contact { display: flex; flex-direction: column; gap: .45rem; font-size: .875rem; }
 .footer__contact a { color: rgba(255,255,255,.8); }
